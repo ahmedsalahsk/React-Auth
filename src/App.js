@@ -7,8 +7,9 @@ import Profile from "./pages/Profile";
 // LEVEL2
 import { useContext } from "react";
 import ThemeContext from "./context/ThemeContext";
-import Signin from './pages/Singin';
+import Signin from './pages/Singin/Singin';
 import Signup from './pages/Signup';
+import EditTask from "pages/edit-task/edit-task";
 
 const router = createBrowserRouter([
   {
@@ -19,6 +20,11 @@ const router = createBrowserRouter([
   {
     path: "/signin",
     element: <Signin />,
+  },
+
+  {
+    path: "/edit-task",
+    element: <EditTask/>,
   },
 
 

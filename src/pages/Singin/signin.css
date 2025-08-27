@@ -1,24 +1,7 @@
-.forgot-password{
-  background-color: whitesmoke;
-  width: 400px;
-  height: 333px;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: fixed;
-  
-  scale: 0;
-  transform: translateY(-100vh);
-  transition: 1s;
-}
 
 
-.show-forgot-password{
-scale: 1;
-transform: translateY(0);
 
-}
+
 
 .forgot-pass{
   font-size: 19px;
